@@ -66,7 +66,6 @@ public class Character : MonoBehaviour
     public float playerHeight;
     public LayerMask whatIsGround;
     public bool grounded;
-    private int zeroCounter = 0;
 
     [Header("Slope Handling")]
     public float maxSlopeAngle;
@@ -148,21 +147,14 @@ public class Character : MonoBehaviour
         MovePlayer();
         if (Mathf.Approximately(rb.linearVelocity.y, 0f))
         {
-            if(zeroCounter < 3)
-            {
-                zeroCounter++;
-            }
 
-            if(zeroCounter >= 3) {
+            readyToJump = true;
 
-                readyToJump = true;
-            }
+
+
 
         }
-        else
-        {
-            zeroCounter = 0;
-        }
+
 
 
         if (Input.GetKey(sprintKey))
