@@ -31,6 +31,7 @@ public class Character : MonoBehaviour
 
     [SerializeField] public GameObject hand;
     public bool hahoohooagagagaga;
+    public float handbwove = 0;
 
 
     public float groundDrag;
@@ -163,34 +164,36 @@ public class Character : MonoBehaviour
 
         if (Input.GetKey(sprintKey))
         {
-
-            if (hand.transform.localEulerAngles.z > 12)
+            if(handbwove > 12)
             {
                 hahoohooagagagaga = true;
-
             }
-            if (hand.transform.localEulerAngles.z < -12)
+            if(handbwove < -12)
             {
                 hahoohooagagagaga = false;
             }
 
-            if (hahoohooagagagaga)
+            if(hahoohooagagagaga)
             {
-            //    hand.transform.localEulerAngles = new Vector3(hand.transform.localEulerAngles.x, hand.transform.localEulerAngles.y, hand.transform.localEulerAngles.z - 1);
-
-            //}
-            //else
-            //{
-            //    hand.transform.localEulerAngles = new Vector3(hand.transform.localEulerAngles.x, hand.transform.localEulerAngles.y, hand.transform.localEulerAngles.z + 1);
-
+                handbwove--;
             }
+
+            else //if (!hahoohooagagagaga)
+            {
+                handbwove++;
+            }
+            
+
 
         }
         else
         {
-            hand.transform.localEulerAngles = new Vector3(0, 0, 0);
+            handbwove = 0;
+
         }
-        
+        Vector3 currentRotation = hand.transform.eulerAngles;
+        currentRotation.z = handbwove;
+        hand.transform.eulerAngles = currentRotation;
 
 
     }

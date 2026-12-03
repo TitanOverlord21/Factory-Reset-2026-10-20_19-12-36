@@ -2413,6 +2413,8 @@ MonoBehaviour:
   sprintSpeed: 10
   slideSpeed: 30
   hand: {fileID: 636737375}
+  hahoohooagagagaga: 0
+  handbwove: 0
   groundDrag: 5
   jumpForce: 10
   airMultiplier: 0.4
@@ -10461,6 +10463,7 @@ MonoBehaviour:
   sensY: 1000
   orientation: {fileID: 1091041041}
   hand: {fileID: 636737375}
+  handSkew: 1
   Interact: 101
 --- !u!114 &1701087858
 MonoBehaviour:
