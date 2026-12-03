@@ -11,7 +11,7 @@ public class Timer : MonoBehaviour
     public float CountdownMax = 300f;
     public float loopCount;
     
-    public GameObject Player;
+    [SerializeField] public GameObject Player;
     public GameObject spawnPoint;
 
     private Vector3 StartPosition1;
@@ -30,6 +30,7 @@ public class Timer : MonoBehaviour
 
     public TextMeshProUGUI total_time;
     public TextMeshProUGUI num_attempts;
+    public TextMesh handTimer;
     
     public RawImage reticle;
     public RawImage background;
@@ -63,6 +64,8 @@ public class Timer : MonoBehaviour
             Countdown -= Time.deltaTime;
             //Update the timer display immediately after the time changes and before the countdown is checked against 0.
             total_time.text = Countdown.ToString("F0");
+            handTimer.text = Countdown.ToString("F0");
+
             if (Countdown <= 0)
             {
                 Loop();
@@ -120,6 +123,9 @@ public class Timer : MonoBehaviour
     {
         loopCount++;
         num_attempts.text = loopCount.ToString("F0");
+
+        
+
 
         
         Player.transform.position = StartPosition3;

@@ -46,6 +46,9 @@ public class Character : MonoBehaviour
     private float startYScale;
 
     public bool youSmallNow = false;
+    public float smallFactor = 10;
+    [SerializeField] public GameObject Pod;
+
 
 
 
@@ -164,11 +167,11 @@ public class Character : MonoBehaviour
 
         if (Input.GetKey(sprintKey))
         {
-            if(handbwove > 12)
+            if(handbwove > 4)
             {
                 hahoohooagagagaga = true;
             }
-            if(handbwove < -12)
+            if(handbwove < -4)
             {
                 hahoohooagagagaga = false;
             }
@@ -195,6 +198,13 @@ public class Character : MonoBehaviour
         currentRotation.z = handbwove;
         hand.transform.eulerAngles = currentRotation;
 
+
+
+
+        if(Pod.activeInHierarchy && youSmallNow)
+        {
+            ShrinkPlayer();
+        }
 
     }
 
@@ -254,8 +264,8 @@ public class Character : MonoBehaviour
         if (youSmallNow)
         {
             youSmallNow = false;
-            crouchYScale *= 5;
-            startYScale *= 5;
+            crouchYScale *= smallFactor;
+            startYScale *= smallFactor;
             transform.localScale = new Vector3(transform.localScale.x, startYScale, transform.localScale.z);
 
         }
@@ -263,8 +273,8 @@ public class Character : MonoBehaviour
         else
         {
             youSmallNow = true;
-            crouchYScale /= 5;
-            startYScale /= 5;
+            crouchYScale /= smallFactor;
+            startYScale /= smallFactor;
             transform.localScale = new Vector3(transform.localScale.x, startYScale, transform.localScale.z);
 
         }

@@ -73,15 +73,13 @@ public class Eyes : MonoBehaviour
 
 //Adam trying to figure out Raycast for interact
     private void ShootInteractBeam(){
-        //where to shoot (straight)
+        //where to shoot (center of camera)
     Ray InteractBeam = DaCamera.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0f));
 
     //It hits what it hits
     RaycastHit WhatItHit;
 
-    //FIRE!
-    // Right now it's firing 100 float value away, and kinda hard to see with no retical or anything.
-    if (Physics.Raycast(InteractBeam, out WhatItHit, 100f)){
+    if (Physics.Raycast(InteractBeam, out WhatItHit, 10f)){
         string TargetStruck = WhatItHit.collider.gameObject.name;
         Debug.Log(TargetStruck);
         Interacted?.Invoke(TargetStruck);
