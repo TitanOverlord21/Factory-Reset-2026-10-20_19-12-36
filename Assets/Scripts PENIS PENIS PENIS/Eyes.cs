@@ -10,6 +10,10 @@ public class Eyes : MonoBehaviour
 
     public Transform orientation;
 
+    [SerializeField] public GameObject hand;
+    public float handSkew = 1;
+
+
     float xRotation;
     float yRotation;
 
@@ -48,8 +52,24 @@ public class Eyes : MonoBehaviour
         //Checking for interact
         if (Input.GetKeyDown(Interact)){
             ShootInteractBeam();
-        };
+            hand.transform.localScale = new Vector3(1, 1, 10);
+        }
+
+
+
+        if (Input.GetKeyUp(Interact))
+        {
+            hand.transform.localScale = new Vector3(1, 1, 1);
+        }
+        
+
     }
+
+
+
+
+
+
 
 //Adam trying to figure out Raycast for interact
     private void ShootInteractBeam(){

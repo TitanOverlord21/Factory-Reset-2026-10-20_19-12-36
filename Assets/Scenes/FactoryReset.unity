@@ -1093,9 +1093,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 109946574}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.71911025, y: -0.24172407, z: 0.32250082, w: 0.566077}
-  m_LocalPosition: {x: 0.1428, y: 0.208, z: -0.1876}
-  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_LocalRotation: {x: 0.62926185, y: -0.28385222, z: 0.29749668, w: 0.65950984}
+  m_LocalPosition: {x: 0.11865093, y: 0.19189993, z: -0.019507885}
+  m_LocalScale: {x: 0.02, y: 0.02, z: 0.02}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1885057211}
@@ -2481,6 +2481,9 @@ MonoBehaviour:
   walkSpeed: 7
   sprintSpeed: 10
   slideSpeed: 30
+  hand: {fileID: 636737375}
+  hahoohooagagagaga: 0
+  handbwove: 0
   groundDrag: 5
   jumpForce: 10
   airMultiplier: 0.4
@@ -4531,6 +4534,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4054803718152183385, guid: 059d1e41eae0a2c4faf03b642809e6cd, type: 3}
   m_PrefabInstance: {fileID: 614561122}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &636737375 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 184390981856781832, guid: 6e739f12e09735949875a0d2ee61ee01, type: 3}
+  m_PrefabInstance: {fileID: 680942220}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &657506305
 GameObject:
   m_ObjectHideFlags: 0
@@ -4717,7 +4725,7 @@ GameObject:
   - component: {fileID: 659823088}
   - component: {fileID: 659823087}
   m_Layer: 5
-  m_Name: TotalTime
+  m_Name: NUIMAttempts
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4890,9 +4898,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 184390981856781832, guid: 6e739f12e09735949875a0d2ee61ee01, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 6e739f12e09735949875a0d2ee61ee01, type: 3}
       propertyPath: m_Name
       value: STAND IN GLOVES
+      objectReference: {fileID: 0}
+    - target: {fileID: 2559919252960297451, guid: 6e739f12e09735949875a0d2ee61ee01, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7767,8 +7783,8 @@ Transform:
   m_GameObject: {fileID: 1295887810}
   serializedVersion: 2
   m_LocalRotation: {x: 0.6807409, y: -0.04391355, z: 0.04707114, w: 0.7296902}
-  m_LocalPosition: {x: -0.0582, y: 0.1437, z: -0.2645}
-  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_LocalPosition: {x: -0.13086274, y: 0.19400118, z: -0.16896772}
+  m_LocalScale: {x: 0.02, y: 0.02, z: 0.02}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1885057211}
@@ -10515,6 +10531,8 @@ MonoBehaviour:
   sensX: 1000
   sensY: 1000
   orientation: {fileID: 1091041041}
+  hand: {fileID: 636737375}
+  handSkew: 1
   Interact: 101
 --- !u!114 &1701087858
 MonoBehaviour:
@@ -12386,7 +12404,7 @@ GameObject:
   - component: {fileID: 2085187832}
   - component: {fileID: 2085187831}
   m_Layer: 5
-  m_Name: NumATTEMPTS
+  m_Name: TotalTime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

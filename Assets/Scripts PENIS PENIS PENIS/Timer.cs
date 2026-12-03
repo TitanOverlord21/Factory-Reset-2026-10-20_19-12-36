@@ -85,6 +85,15 @@ public class Timer : MonoBehaviour
             CloseMenu();
         }
 
+        if (Input.GetKeyDown(KeyCode.Return))
+        {
+            if(Frozen)
+            {
+                StartLoop();
+            }
+        }
+
+
     }
 
     public void StartLoop()

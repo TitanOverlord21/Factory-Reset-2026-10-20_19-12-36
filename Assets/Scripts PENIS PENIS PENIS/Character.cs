@@ -29,6 +29,9 @@ public class Character : MonoBehaviour
     private float desiredMoveSpeed;
     private float lastDesiredMoveSpeed;
 
+    [SerializeField] public GameObject hand;
+    public bool hahoohooagagagaga;
+    public float handbwove = 0;
 
 
     public float groundDrag;
@@ -159,6 +162,40 @@ public class Character : MonoBehaviour
         }
 
 
+        if (Input.GetKey(sprintKey))
+        {
+            if(handbwove > 12)
+            {
+                hahoohooagagagaga = true;
+            }
+            if(handbwove < -12)
+            {
+                hahoohooagagagaga = false;
+            }
+
+            if(hahoohooagagagaga)
+            {
+                handbwove--;
+            }
+
+            else //if (!hahoohooagagagaga)
+            {
+                handbwove++;
+            }
+            
+
+
+        }
+        else
+        {
+            handbwove = 0;
+
+        }
+        Vector3 currentRotation = hand.transform.eulerAngles;
+        currentRotation.z = handbwove;
+        hand.transform.eulerAngles = currentRotation;
+
+
     }
 
     private void MyInput()
@@ -180,6 +217,8 @@ public class Character : MonoBehaviour
             readyToJump = false;
             JumpSoundSource.Play();
             Jump();
+
+
 
             //Invoke(nameof(ResetJump), jumpCooldown);
         }
@@ -271,6 +310,10 @@ public class Character : MonoBehaviour
         {
             state = MovementState.sprinting;
             desiredMoveSpeed = sprintSpeed;
+
+            
+
+
         }
         // Mode - Walking
 
