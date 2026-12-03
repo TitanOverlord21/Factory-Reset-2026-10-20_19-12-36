@@ -2637,6 +2637,7 @@ Transform:
   - {fileID: 1280644187}
   - {fileID: 532491113}
   - {fileID: 1992734997}
+  - {fileID: 1023070287}
   - {fileID: 1229750671}
   - {fileID: 1535182675}
   - {fileID: 1399283371}
@@ -3231,12 +3232,17 @@ MonoBehaviour:
   walkSpeed: 7
   sprintSpeed: 10
   slideSpeed: 30
+  hand: {fileID: 1707108976}
+  hahoohooagagagaga: 0
+  handbwove: 0
   groundDrag: 5
   jumpForce: 10
   airMultiplier: 0.4
   crouchSpeed: 3.5
   crouchYScale: 0.5
   youSmallNow: 0
+  smallFactor: 10
+  Pod: {fileID: 1885057210}
   jumpKey: 32
   sprintKey: 304
   crouchKey: 99
@@ -9693,6 +9699,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4054803718152183385, guid: 059d1e41eae0a2c4faf03b642809e6cd, type: 3}
   m_PrefabInstance: {fileID: 1022371472}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &1023070287 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+  m_PrefabInstance: {fileID: 1643013750}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1025408693 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -1739091126954662406, guid: 23b8b74a3d8354d4b882eccf0ddee349, type: 3}
@@ -14604,6 +14615,63 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
   m_PrefabInstance: {fileID: 1631108271}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1643013750
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 237793900}
+    m_Modifications:
+    - target: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.94
+      objectReference: {fileID: 0}
+    - target: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -5.51
+      objectReference: {fileID: 0}
+    - target: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6576380288727232797, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
+      propertyPath: m_Name
+      value: Hallway_DoorFullTextured (56)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
 --- !u!1001 &1643409186
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15294,6 +15362,8 @@ MonoBehaviour:
   sensX: 1000
   sensY: 1000
   orientation: {fileID: 1091041041}
+  hand: {fileID: 0}
+  handSkew: 1
   Interact: 101
 --- !u!114 &1701087858
 MonoBehaviour:
@@ -18147,6 +18217,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 237793900}
     m_Modifications:
+    - target: {fileID: 1074392745107988912, guid: 059d1e41eae0a2c4faf03b642809e6cd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0281
+      objectReference: {fileID: 0}
     - target: {fileID: 3678982206154638563, guid: 059d1e41eae0a2c4faf03b642809e6cd, type: 3}
       propertyPath: m_Name
       value: Hallway_CorridorTextured (15)
@@ -18191,6 +18265,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5356070821407657317, guid: 059d1e41eae0a2c4faf03b642809e6cd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0278
+      objectReference: {fileID: 0}
     - target: {fileID: 6675435233364613188, guid: 059d1e41eae0a2c4faf03b642809e6cd, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.003
@@ -18220,7 +18298,8 @@ PrefabInstance:
       value: 0.0232
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 857933568640750063, guid: 059d1e41eae0a2c4faf03b642809e6cd, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 059d1e41eae0a2c4faf03b642809e6cd, type: 3}
@@ -18269,6 +18348,7 @@ MonoBehaviour:
   timerPLACEHOLDER: {fileID: 2064799257}
   total_time: {fileID: 659823087}
   num_attempts: {fileID: 2085187831}
+  handTimer: {fileID: 1655836422}
   reticle: {fileID: 2121413375}
   background: {fileID: 708178683}
   keyBinds: {fileID: 65242683}
