@@ -46,10 +46,10 @@ public class Character : MonoBehaviour
     private float startYScale;
 
     public bool youSmallNow = false;
-    public float smallFactor = 10;
     [SerializeField] public GameObject Pod;
 
-
+    [SerializeField] public CapsuleCollider playerCapsule;
+    [SerializeField] public MeshCollider playerCylinder;
 
 
     [Header("Keybinds")]
@@ -80,7 +80,6 @@ public class Character : MonoBehaviour
     Vector3 moveDirection;
 
     Rigidbody rb;
-    [SerializeField] GameObject pod;
 
     public MovementState state;
 
@@ -211,7 +210,7 @@ public class Character : MonoBehaviour
         // jump stuff
 
         
-        if(Input.GetKeyDown(jumpKey) && readyToJump)
+        if(Input.GetKeyDown(jumpKey) && readyToJump && !youSmallNow)
         {
             // if (grounded){
             //     Debug.Log("Should jump");
@@ -256,8 +255,10 @@ public class Character : MonoBehaviour
         if (youSmallNow)
         {
             youSmallNow = false;
-            crouchYScale *= smallFactor;
-            startYScale *= smallFactor;
+            playerCapsule.enabled = true;
+            playerCylinder.enabled = false;
+            crouchYScale *= 5;
+            startYScale *= 5;
             transform.localScale = new Vector3(transform.localScale.x, startYScale, transform.localScale.z);
 
         }
@@ -265,8 +266,10 @@ public class Character : MonoBehaviour
         else
         {
             youSmallNow = true;
-            crouchYScale /= smallFactor;
-            startYScale /= smallFactor;
+            playerCapsule.enabled = false;
+            playerCylinder.enabled = true;
+            crouchYScale /= 5;
+            startYScale /= 5;
             transform.localScale = new Vector3(transform.localScale.x, startYScale, transform.localScale.z);
 
         }
