@@ -19,6 +19,6 @@ public class PlayYourFuckingAnimationWhenCodeEnteredScript : MonoBehaviour
     }
 
 private void PlayAnimationYouHave(){
-    DaAnimator.Play("DoorOpenAnimation");
+    DaAnimator.Play("DoorOpenAnimation");//Note that "DoorOpenAnimation" is just what Kyle called it this time, not in general, so it won't work on other animations as is...
 }
 }
