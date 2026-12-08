@@ -1,4 +1,5 @@
 using UnityEngine;
+using System;
 using System.Collections.Generic;
 
 public class KeyPadScript : MonoBehaviour
@@ -7,15 +8,11 @@ public class KeyPadScript : MonoBehaviour
     [SerializeField] private List <int> CorrectCode = new List<int>();
     private List <int> CodeEntered = new List<int>();
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public static event Action CorrectCodeEntered;
 
 
 
-        private void OnEnable()
+    private void OnEnable()
     {
         // StairsForNow.StairFixed1 += FixSelf1;
         Eyes.Interacted += ButtonIsClicked;
@@ -79,6 +76,7 @@ public class KeyPadScript : MonoBehaviour
             if (CodeEntered[2] == CorrectCode[2]){
                 if (CodeEntered[3] == CorrectCode[3]){
         Destroy(gameObject);
+        CorrectCodeEntered?.Invoke();
     }   
     }
     }
