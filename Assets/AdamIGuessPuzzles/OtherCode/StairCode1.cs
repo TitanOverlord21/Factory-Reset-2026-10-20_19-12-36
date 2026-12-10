@@ -9,21 +9,23 @@ public class StairCode1 : MonoBehaviour
 
     private string NameOfStair;
     // private float RightXValue = 0.0f;
-    private float RightYValue = 3.0f;
-    private float RightZValue = 8.5f;
+    private float RightXValue = 1.5854739f;
+    private float RightYValue = 0.0713622272f;
+    private float RightZValue = -0.00720138522f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         NameOfStair = gameObject.name;//I guess I could just use gameObject.name instead of NameOfStair every time...
-        char StairNumberWord = NameOfStair[5];
+        char StairNumberWord = NameOfStair[11];
         // Debug.Log("strnmbris" + StairNumberWord);
         int StairNumber = int.Parse(StairNumberWord.ToString());
         if (StairNumber != 1){
         StairNumber -= 1;
-        // The ratio of Y to Z has to stay with the slope. I should serialize a variable so that I can make that change scale off of, but whatever for now. .84 to 1 btw.
-        RightYValue += (1.2585f * StairNumber);
+        // I just had an AI calculate the angle they should follow from my original, simpler code. It just fed me the right number to multiply by now for Rain's stairs instead of mine.
+        RightXValue -= (0.02360034f * StairNumber);
+        RightYValue += (0.03997959f * StairNumber);
         // Debug.Log(RightYValue + "is the y value");
-        RightZValue -= (1.5f * StairNumber);
+        RightZValue += (0.0624237f * StairNumber);
         };
     }
 
@@ -53,8 +55,8 @@ public class StairCode1 : MonoBehaviour
         //if it's you
         if (TargetStruck == NameOfStair){
             //go in the right place
-        transform.localPosition = new Vector3(0.0f, RightYValue, RightZValue);
-        this.transform.eulerAngles = new Vector3(10,0,0);
+        transform.localPosition = new Vector3(RightXValue, RightYValue, RightZValue);
+        this.transform.eulerAngles = new Vector3(0,-20.71f,0);
             // StairPickUpSound.Play(); SHOULD EXIST BUT JUST 4 NOW
 
             gameObject.layer = LayerMask.NameToLayer("whatIsGround");
