@@ -28896,6 +28896,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f0f63b2069f9554b98bfa2a4142e725, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Eyes
+  reticle: {fileID: 0}
+  reticle2: {fileID: 0}
   sensX: 1000
   sensY: 1000
   orientation: {fileID: 1091041041}
@@ -32975,6 +32977,75 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5ee38cac5d0088a43bd714d0fc62eb84, type: 3}
+--- !u!1001 &1928526535
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 4.508327
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 7.923574
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 4.508327
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 23.463678
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 13.7
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 23.463108
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
+      propertyPath: m_Name
+      value: Syringe
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 688788699ead215479f1e7ef0fe2d70f, type: 3}
 --- !u!1001 &1937441429
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -35216,6 +35287,7 @@ MonoBehaviour:
   Frozen: 0
   Pod: {fileID: 1885057210}
   Gloves: {fileID: 2376407}
+  Shrink: {fileID: 0}
   timerPLACEHOLDER: {fileID: 2064799257}
   total_time: {fileID: 659823087}
   num_attempts: {fileID: 2085187831}
@@ -36392,3 +36464,4 @@ SceneRoots:
   - {fileID: 1657921091}
   - {fileID: 467713782}
   - {fileID: 998570671}
+  - {fileID: 1928526535}
