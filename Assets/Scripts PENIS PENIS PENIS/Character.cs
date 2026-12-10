@@ -46,7 +46,10 @@ public class Character : MonoBehaviour
     private float startYScale;
 
     public bool youSmallNow = false;
+    [SerializeField] public GameObject Pod;
 
+    [SerializeField] public CapsuleCollider playerCapsule;
+    [SerializeField] public MeshCollider playerCylinder;
 
 
     [Header("Keybinds")]
@@ -63,7 +66,6 @@ public class Character : MonoBehaviour
     public float playerHeight;
     public LayerMask whatIsGround;
     public bool grounded;
-    private int zeroCounter = 0;
 
     [Header("Slope Handling")]
     public float maxSlopeAngle;
@@ -78,7 +80,6 @@ public class Character : MonoBehaviour
     Vector3 moveDirection;
 
     Rigidbody rb;
-    [SerializeField] GameObject pod;
 
     public MovementState state;
 
@@ -145,30 +146,23 @@ public class Character : MonoBehaviour
         MovePlayer();
         if (Mathf.Approximately(rb.linearVelocity.y, 0f))
         {
-            if(zeroCounter < 3)
-            {
-                zeroCounter++;
-            }
 
-            if(zeroCounter >= 3) {
+            readyToJump = true;
 
-                readyToJump = true;
-            }
+
+
 
         }
-        else
-        {
-            zeroCounter = 0;
-        }
+
 
 
         if (Input.GetKey(sprintKey))
         {
-            if(handbwove > 12)
+            if(handbwove > 4)
             {
                 hahoohooagagagaga = true;
             }
-            if(handbwove < -12)
+            if(handbwove < -4)
             {
                 hahoohooagagagaga = false;
             }
@@ -196,6 +190,13 @@ public class Character : MonoBehaviour
         hand.transform.eulerAngles = currentRotation;
 
 
+
+
+        if(Pod.activeInHierarchy && youSmallNow)
+        {
+            ShrinkPlayer();
+        }
+
     }
 
     private void MyInput()
@@ -209,7 +210,7 @@ public class Character : MonoBehaviour
         // jump stuff
 
         
-        if(Input.GetKeyDown(jumpKey) && readyToJump)
+        if(Input.GetKeyDown(jumpKey) && readyToJump && !youSmallNow)
         {
             // if (grounded){
             //     Debug.Log("Should jump");
@@ -254,6 +255,8 @@ public class Character : MonoBehaviour
         if (youSmallNow)
         {
             youSmallNow = false;
+            playerCapsule.enabled = true;
+            playerCylinder.enabled = false;
             crouchYScale *= 5;
             startYScale *= 5;
             transform.localScale = new Vector3(transform.localScale.x, startYScale, transform.localScale.z);
@@ -263,6 +266,8 @@ public class Character : MonoBehaviour
         else
         {
             youSmallNow = true;
+            playerCapsule.enabled = false;
+            playerCylinder.enabled = true;
             crouchYScale /= 5;
             startYScale /= 5;
             transform.localScale = new Vector3(transform.localScale.x, startYScale, transform.localScale.z);

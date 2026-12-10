@@ -64,6 +64,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: f3a4fc37985dd274bb359bdfade8159f, type: 2}
+    - target: {fileID: -3250741175455586629, guid: f15f9554be8e64e42a97c7b5ffc1da4a, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: -737623076745027289, guid: f15f9554be8e64e42a97c7b5ffc1da4a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -72,12 +76,49 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hallway_DoorFullTextured
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f15f9554be8e64e42a97c7b5ffc1da4a, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 2562720299117547947, guid: f15f9554be8e64e42a97c7b5ffc1da4a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: aa382976d563168409ce37158855f22a, type: 2}
+    - target: {fileID: 5385675515949273585, guid: f15f9554be8e64e42a97c7b5ffc1da4a, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f15f9554be8e64e42a97c7b5ffc1da4a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6475172171065905640}
   m_SourcePrefab: {fileID: 100100000, guid: f15f9554be8e64e42a97c7b5ffc1da4a, type: 3}
+--- !u!1 &6576380288727232797 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f15f9554be8e64e42a97c7b5ffc1da4a, type: 3}
+  m_PrefabInstance: {fileID: 6305768275976031308}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &6475172171065905640
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6576380288727232797}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.2591498, y: 0.17825964, z: 0.020320857}
+  m_Center: {x: 0.0029910807, y: 0.08906978, z: 0.010160425}
