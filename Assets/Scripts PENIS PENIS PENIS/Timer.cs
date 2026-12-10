@@ -22,6 +22,7 @@ public class Timer : MonoBehaviour
 
     [SerializeField] public GameObject Pod;
     [SerializeField] public GameObject Gloves;
+    [SerializeField] public GameObject Shrink;
 
 
 
@@ -106,6 +107,8 @@ public class Timer : MonoBehaviour
         rb.constraints = ~RigidbodyConstraints.FreezePosition;
         Debug.Log("Loop Start");
         Pod.SetActive(false);
+        Shrink.SetActive(true);
+
 
         Gloves.SetActive(true);
 
@@ -124,10 +127,11 @@ public class Timer : MonoBehaviour
         loopCount++;
         num_attempts.text = loopCount.ToString("F0");
 
-        
+        Shrink.SetActive(false);
 
 
-        
+
+
         Player.transform.position = StartPosition3;
 
         Frozen = true;
@@ -188,15 +192,27 @@ public class Timer : MonoBehaviour
     {
         // StairsForNow.StairFixed1 += FixSelf1;
         GlovesScript.GlovesOn += MakeTimerLonger;
+        ShrinkPowerUp.shrinkTime += shrinkTimer;
+
     }
     private void OnDisable()
     {
         // StairsForNow.StairFixed1 -= FixSelf1;
         GlovesScript.GlovesOn -= MakeTimerLonger;
+        ShrinkPowerUp.shrinkTime -= shrinkTimer;
     }
 
     private void MakeTimerLonger()
     {
         CountdownMax = 30;
     }
+
+
+    private void shrinkTimer()
+    {
+        CountdownMax = 60;
+        Shrink.SetActive(false);
+
+    }
+
 }
