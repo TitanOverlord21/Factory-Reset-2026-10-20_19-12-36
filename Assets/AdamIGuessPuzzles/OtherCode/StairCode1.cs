@@ -56,7 +56,7 @@ public class StairCode1 : MonoBehaviour
         if (TargetStruck == NameOfStair){
             //go in the right place
         transform.localPosition = new Vector3(RightXValue, RightYValue, RightZValue);
-        this.transform.eulerAngles = new Vector3(0,-20.71f,0);
+        this.transform.eulerAngles = new Vector3(-30f,-20.71f,0);
             // StairPickUpSound.Play(); SHOULD EXIST BUT JUST 4 NOW
 
             gameObject.layer = LayerMask.NameToLayer("whatIsGround");
