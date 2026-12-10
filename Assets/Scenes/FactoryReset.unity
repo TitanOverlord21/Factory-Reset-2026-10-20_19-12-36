@@ -242,6 +242,9 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2c031641ebea8d743908e9161dc15d3c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 603482688}
     - targetCorrespondingSourceObject: {fileID: 2185512022143744475, guid: 2c031641ebea8d743908e9161dc15d3c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1256611341}
@@ -525,6 +528,118 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5766911734665702311, guid: a2f7bb452958d7f428345e6659c558dd, type: 3}
   m_PrefabInstance: {fileID: 14390214}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &18222663
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 18222664}
+  - component: {fileID: 18222667}
+  - component: {fileID: 18222666}
+  - component: {fileID: 18222665}
+  m_Layer: 10
+  m_Name: BoxObstacle (32)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &18222664
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 18222663}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.020660097, z: -0, w: 0.99978656}
+  m_LocalPosition: {x: -58.12, y: 34, z: -46.79}
+  m_LocalScale: {x: 2.3879366, y: 2.387937, z: 2.3879366}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1362124192}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.368, z: 0}
+--- !u!65 &18222665
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 18222663}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &18222666
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 18222663}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7c552365a5bcfca45b05442404a692a0, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &18222667
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 18222663}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1001 &23892431
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1081,6 +1196,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: KeyPad (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 2693135022338981185, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2745406199654676684, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
       propertyPath: m_TagString
       value: interactable
@@ -1178,7 +1297,7 @@ GameObject:
   - component: {fileID: 44863852}
   - component: {fileID: 44863851}
   - component: {fileID: 44863850}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (28)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1330,7 +1449,7 @@ GameObject:
   - component: {fileID: 56916443}
   - component: {fileID: 56916442}
   - component: {fileID: 56916441}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: CylinderObstacle (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1863,7 +1982,7 @@ GameObject:
   - component: {fileID: 79276122}
   - component: {fileID: 79276121}
   - component: {fileID: 79276120}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2047,7 +2166,7 @@ GameObject:
   - component: {fileID: 96796814}
   - component: {fileID: 96796813}
   - component: {fileID: 96796812}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2217,6 +2336,118 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 176511433303772499, guid: dc68619530b26844ca11e6c8f259cba2, type: 3}
   m_PrefabInstance: {fileID: 100417896}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &106828366
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 106828367}
+  - component: {fileID: 106828370}
+  - component: {fileID: 106828369}
+  - component: {fileID: 106828368}
+  m_Layer: 10
+  m_Name: BoxObstacle (36)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &106828367
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 106828366}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.68905085, z: -0, w: 0.7247131}
+  m_LocalPosition: {x: -60.46, y: 35.32, z: -49.37}
+  m_LocalScale: {x: 1.7550615, y: 1.7550619, z: 1.7550615}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1362124192}
+  m_LocalEulerAnglesHint: {x: 0, y: 87.11, z: 0}
+--- !u!65 &106828368
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 106828366}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &106828369
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 106828366}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7c552365a5bcfca45b05442404a692a0, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &106828370
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 106828366}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &109946574
 GameObject:
   m_ObjectHideFlags: 0
@@ -2355,7 +2586,7 @@ GameObject:
   - component: {fileID: 119947250}
   - component: {fileID: 119947249}
   - component: {fileID: 119947248}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2533,7 +2764,7 @@ GameObject:
   - component: {fileID: 128070391}
   - component: {fileID: 128070390}
   - component: {fileID: 128070389}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (27)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2971,7 +3202,7 @@ GameObject:
   - component: {fileID: 172273499}
   - component: {fileID: 172273498}
   - component: {fileID: 172273497}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3153,7 +3384,7 @@ GameObject:
   - component: {fileID: 174815112}
   - component: {fileID: 174815111}
   - component: {fileID: 174815110}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3265,7 +3496,7 @@ GameObject:
   - component: {fileID: 175780480}
   - component: {fileID: 175780479}
   - component: {fileID: 175780478}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3456,7 +3687,7 @@ GameObject:
   - component: {fileID: 188471114}
   - component: {fileID: 188471113}
   - component: {fileID: 188471112}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3680,6 +3911,118 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4054803718152183385, guid: 059d1e41eae0a2c4faf03b642809e6cd, type: 3}
   m_PrefabInstance: {fileID: 190946312}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &195535305
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 195535306}
+  - component: {fileID: 195535309}
+  - component: {fileID: 195535308}
+  - component: {fileID: 195535307}
+  m_Layer: 10
+  m_Name: BoxObstacle (35)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &195535306
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 195535305}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.68905085, z: -0, w: 0.7247131}
+  m_LocalPosition: {x: -60.46, y: 33.5, z: -49.42}
+  m_LocalScale: {x: 1.7550615, y: 1.7550619, z: 1.7550615}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1362124192}
+  m_LocalEulerAnglesHint: {x: 0, y: 87.11, z: 0}
+--- !u!65 &195535307
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 195535305}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &195535308
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 195535305}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7c552365a5bcfca45b05442404a692a0, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &195535309
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 195535305}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &203096597
 GameObject:
   m_ObjectHideFlags: 0
@@ -3692,7 +4035,7 @@ GameObject:
   - component: {fileID: 203096601}
   - component: {fileID: 203096600}
   - component: {fileID: 203096599}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (24)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3708,7 +4051,7 @@ Transform:
   m_GameObject: {fileID: 203096597}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.020660097, z: -0, w: 0.99978656}
-  m_LocalPosition: {x: -60.01538, y: 34, z: -46.542114}
+  m_LocalPosition: {x: -60.79, y: 34, z: -47.04}
   m_LocalScale: {x: 2.3879366, y: 2.387937, z: 2.3879366}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3804,7 +4147,7 @@ GameObject:
   - component: {fileID: 214221947}
   - component: {fileID: 214221946}
   - component: {fileID: 214221945}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3916,7 +4259,7 @@ GameObject:
   - component: {fileID: 216540834}
   - component: {fileID: 216540833}
   - component: {fileID: 216540832}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4087,7 +4430,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 218755171}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4128,7 +4471,7 @@ GameObject:
   - component: {fileID: 222084008}
   - component: {fileID: 222084007}
   - component: {fileID: 222084006}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4342,7 +4685,7 @@ GameObject:
   - component: {fileID: 232586137}
   - component: {fileID: 232586136}
   - component: {fileID: 232586135}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4454,7 +4797,7 @@ GameObject:
   - component: {fileID: 234692580}
   - component: {fileID: 234692579}
   - component: {fileID: 234692578}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4563,7 +4906,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 236088053}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4947,7 +5290,7 @@ GameObject:
   - component: {fileID: 254773618}
   - component: {fileID: 254773617}
   - component: {fileID: 254773616}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5171,7 +5514,7 @@ GameObject:
   - component: {fileID: 257367079}
   - component: {fileID: 257367078}
   - component: {fileID: 257367077}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: ReactorRoof
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5283,7 +5626,7 @@ GameObject:
   - component: {fileID: 279291340}
   - component: {fileID: 279291339}
   - component: {fileID: 279291338}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5395,7 +5738,7 @@ GameObject:
   - component: {fileID: 280511604}
   - component: {fileID: 280511603}
   - component: {fileID: 280511602}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (22)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5701,7 +6044,7 @@ GameObject:
   - component: {fileID: 292350238}
   - component: {fileID: 292350237}
   - component: {fileID: 292350236}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6095,7 +6438,7 @@ Transform:
   m_GameObject: {fileID: 324510864}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.12, y: 16.61, z: 148.64}
+  m_LocalPosition: {x: -6.6, y: 16.44, z: 148.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6468,7 +6811,7 @@ GameObject:
   - component: {fileID: 326011848}
   - component: {fileID: 326011847}
   - component: {fileID: 326011846}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6805,7 +7148,7 @@ GameObject:
   - component: {fileID: 360216184}
   - component: {fileID: 360216183}
   - component: {fileID: 360216182}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7206,6 +7549,118 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4054803718152183385, guid: 059d1e41eae0a2c4faf03b642809e6cd, type: 3}
   m_PrefabInstance: {fileID: 374388645}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &383944134
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 383944135}
+  - component: {fileID: 383944138}
+  - component: {fileID: 383944137}
+  - component: {fileID: 383944136}
+  m_Layer: 10
+  m_Name: BoxObstacle (30)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &383944135
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 383944134}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.37189886, z: -0, w: 0.9282732}
+  m_LocalPosition: {x: -64.76538, y: 30.68, z: -45.542114}
+  m_LocalScale: {x: 2.3879366, y: 2.387937, z: 2.3879366}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1362124192}
+  m_LocalEulerAnglesHint: {x: 0, y: 43.666, z: 0}
+--- !u!65 &383944136
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 383944134}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &383944137
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 383944134}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7c552365a5bcfca45b05442404a692a0, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &383944138
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 383944134}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &383998239
 GameObject:
   m_ObjectHideFlags: 0
@@ -7218,7 +7673,7 @@ GameObject:
   - component: {fileID: 383998243}
   - component: {fileID: 383998242}
   - component: {fileID: 383998241}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7402,6 +7857,118 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 6610997231585490405, guid: b0971f8cf0bea9c43bf629149c2aec8e, type: 3}
+--- !u!1 &387374040
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 387374041}
+  - component: {fileID: 387374044}
+  - component: {fileID: 387374043}
+  - component: {fileID: 387374042}
+  m_Layer: 10
+  m_Name: BoxObstacle (31)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &387374041
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 387374040}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.020660097, z: -0, w: 0.99978656}
+  m_LocalPosition: {x: -59.16, y: 36.58, z: -46.92}
+  m_LocalScale: {x: 2.3879366, y: 2.387937, z: 2.3879366}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1362124192}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.368, z: 0}
+--- !u!65 &387374042
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 387374040}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &387374043
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 387374040}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7c552365a5bcfca45b05442404a692a0, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &387374044
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 387374040}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1001 &392311658
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7656,7 +8223,7 @@ GameObject:
   - component: {fileID: 433844469}
   - component: {fileID: 433844468}
   - component: {fileID: 433844467}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8279,7 +8846,7 @@ GameObject:
   - component: {fileID: 464359756}
   - component: {fileID: 464359755}
   - component: {fileID: 464359754}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8531,7 +9098,7 @@ GameObject:
   - component: {fileID: 488596659}
   - component: {fileID: 488596658}
   - component: {fileID: 488596657}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8705,7 +9272,7 @@ GameObject:
   - component: {fileID: 490647721}
   - component: {fileID: 490647720}
   - component: {fileID: 490647719}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9261,7 +9828,7 @@ GameObject:
   - component: {fileID: 540853280}
   - component: {fileID: 540853279}
   - component: {fileID: 540853278}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: CylinderObstacle (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10227,6 +10794,133 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &603482687
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 603482688}
+  - component: {fileID: 603482690}
+  - component: {fileID: 603482689}
+  m_Layer: 0
+  m_Name: Spot Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &603482688
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 603482687}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2376408}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &603482689
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 603482687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &603482690
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 603482687}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 0
+  m_Color: {r: 0.81886786, g: 0.73360133, b: 0, a: 1}
+  m_Intensity: 4
+  m_Range: 15
+  m_SpotAngle: 113.779495
+  m_InnerSpotAngle: 44.16709
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.1
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1001 &608081904
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10382,7 +11076,7 @@ GameObject:
   - component: {fileID: 612186850}
   - component: {fileID: 612186849}
   - component: {fileID: 612186848}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10658,7 +11352,7 @@ GameObject:
   - component: {fileID: 631317162}
   - component: {fileID: 631317161}
   - component: {fileID: 631317160}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10927,6 +11621,118 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &657970539
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 657970540}
+  - component: {fileID: 657970543}
+  - component: {fileID: 657970542}
+  - component: {fileID: 657970541}
+  m_Layer: 10
+  m_Name: BoxObstacle (29)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &657970540
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 657970539}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.37189886, z: -0, w: 0.9282732}
+  m_LocalPosition: {x: -62.55, y: 28.25, z: -43.38}
+  m_LocalScale: {x: 2.3879366, y: 2.387937, z: 2.3879366}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1362124192}
+  m_LocalEulerAnglesHint: {x: 0, y: 43.666, z: 0}
+--- !u!65 &657970541
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 657970539}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &657970542
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 657970539}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7c552365a5bcfca45b05442404a692a0, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &657970543
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 657970539}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1001 &659317694
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11731,7 +12537,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 711035968}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11772,7 +12578,7 @@ GameObject:
   - component: {fileID: 711106984}
   - component: {fileID: 711106983}
   - component: {fileID: 711106982}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12310,7 +13116,7 @@ GameObject:
   - component: {fileID: 724199340}
   - component: {fileID: 724199339}
   - component: {fileID: 724199338}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12671,7 +13477,7 @@ GameObject:
   - component: {fileID: 741391454}
   - component: {fileID: 741391453}
   - component: {fileID: 741391452}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12783,7 +13589,7 @@ GameObject:
   - component: {fileID: 749006607}
   - component: {fileID: 749006606}
   - component: {fileID: 749006605}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12883,6 +13689,55 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 749006603}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &749366655
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 749366657}
+  - component: {fileID: 749366656}
+  m_Layer: 0
+  m_Name: Global Volume
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &749366656
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 749366655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
+  m_IsGlobal: 1
+  priority: 0
+  blendDistance: 0
+  weight: 1
+  sharedProfile: {fileID: 11400000, guid: 4a562ec8c918515498a37ff8989fbea8, type: 2}
+--- !u!4 &749366657
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 749366655}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5353991, y: 14.377785, z: 160.65205}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &749395988
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13091,7 +13946,7 @@ GameObject:
   - component: {fileID: 756689266}
   - component: {fileID: 756689265}
   - component: {fileID: 756689264}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (19)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13203,7 +14058,7 @@ GameObject:
   - component: {fileID: 758238335}
   - component: {fileID: 758238334}
   - component: {fileID: 758238333}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (14)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13465,7 +14320,7 @@ GameObject:
   - component: {fileID: 764325174}
   - component: {fileID: 764325173}
   - component: {fileID: 764325172}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13647,7 +14502,7 @@ GameObject:
   - component: {fileID: 771955711}
   - component: {fileID: 771955710}
   - component: {fileID: 771955709}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14359,7 +15214,7 @@ GameObject:
   - component: {fileID: 803237587}
   - component: {fileID: 803237586}
   - component: {fileID: 803237585}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14530,7 +15385,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 804608506}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14703,7 +15558,7 @@ GameObject:
   - component: {fileID: 822506600}
   - component: {fileID: 822506599}
   - component: {fileID: 822506598}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15090,7 +15945,7 @@ GameObject:
   - component: {fileID: 860426252}
   - component: {fileID: 860426251}
   - component: {fileID: 860426250}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (26)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15376,7 +16231,7 @@ GameObject:
   - component: {fileID: 868506680}
   - component: {fileID: 868506679}
   - component: {fileID: 868506678}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16038,7 +16893,7 @@ GameObject:
   - component: {fileID: 922628698}
   - component: {fileID: 922628697}
   - component: {fileID: 922628696}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16150,7 +17005,7 @@ GameObject:
   - component: {fileID: 925401639}
   - component: {fileID: 925401638}
   - component: {fileID: 925401637}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16335,7 +17190,7 @@ GameObject:
   - component: {fileID: 940095863}
   - component: {fileID: 940095862}
   - component: {fileID: 940095861}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: CylinderObstacle (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16351,7 +17206,7 @@ Transform:
   m_GameObject: {fileID: 940095859}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.64167625, z: -0, w: 0.76697564}
-  m_LocalPosition: {x: -73.01538, y: 24.875, z: -38.042114}
+  m_LocalPosition: {x: -70.38, y: 22.97, z: -39.43}
   m_LocalScale: {x: 3.2834616, y: 6.3472595, z: 3.2834616}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16511,7 +17366,7 @@ GameObject:
   - component: {fileID: 944015665}
   - component: {fileID: 944015664}
   - component: {fileID: 944015663}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16620,7 +17475,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 949704915}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf (8)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16701,7 +17556,7 @@ GameObject:
   - component: {fileID: 955806423}
   - component: {fileID: 955806422}
   - component: {fileID: 955806421}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16813,7 +17668,7 @@ GameObject:
   - component: {fileID: 961025299}
   - component: {fileID: 961025298}
   - component: {fileID: 961025297}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17051,7 +17906,7 @@ GameObject:
   - component: {fileID: 962910456}
   - component: {fileID: 962910455}
   - component: {fileID: 962910454}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17286,7 +18141,8 @@ GameObject:
   - component: {fileID: 966884768}
   - component: {fileID: 966884767}
   - component: {fileID: 966884766}
-  m_Layer: 0
+  - component: {fileID: 966884770}
+  m_Layer: 10
   m_Name: ObjectiveTool
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17308,7 +18164,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -17386,6 +18242,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1362124192}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &966884770
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 966884765}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 833d70c58df34444cacbaec3f3d28113, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VictoryPickup
 --- !u!1001 &970707399
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17861,7 +18729,7 @@ GameObject:
   - component: {fileID: 981075573}
   - component: {fileID: 981075572}
   - component: {fileID: 981075571}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (20)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18112,7 +18980,7 @@ GameObject:
   - component: {fileID: 988297634}
   - component: {fileID: 988297633}
   - component: {fileID: 988297632}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18224,7 +19092,7 @@ GameObject:
   - component: {fileID: 990894621}
   - component: {fileID: 990894620}
   - component: {fileID: 990894619}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18336,7 +19204,7 @@ GameObject:
   - component: {fileID: 993633176}
   - component: {fileID: 993633175}
   - component: {fileID: 993633174}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (18)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19326,7 +20194,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: bc9902001839dc947963313582a1ab28, type: 2}
     - target: {fileID: 1943070461934198583, guid: b0971f8cf0bea9c43bf629149c2aec8e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.174
+      value: -0.182
       objectReference: {fileID: 0}
     - target: {fileID: 1943070461934198583, guid: b0971f8cf0bea9c43bf629149c2aec8e, type: 3}
       propertyPath: m_LocalPosition.y
@@ -19747,6 +20615,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1663101726663239508, guid: b0971f8cf0bea9c43bf629149c2aec8e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1998485717}
+    - targetCorrespondingSourceObject: {fileID: 1663101726663239508, guid: b0971f8cf0bea9c43bf629149c2aec8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1998485721}
     - targetCorrespondingSourceObject: {fileID: 2557003037127485647, guid: b0971f8cf0bea9c43bf629149c2aec8e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1119538206}
@@ -20038,7 +20909,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1020616903}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20072,7 +20943,7 @@ GameObject:
   - component: {fileID: 1022161653}
   - component: {fileID: 1022161652}
   - component: {fileID: 1022161651}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (25)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20357,7 +21228,7 @@ GameObject:
   - component: {fileID: 1037613649}
   - component: {fileID: 1037613648}
   - component: {fileID: 1037613647}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20735,7 +21606,7 @@ GameObject:
   - component: {fileID: 1053398333}
   - component: {fileID: 1053398332}
   - component: {fileID: 1053398331}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20847,7 +21718,7 @@ GameObject:
   - component: {fileID: 1057393924}
   - component: {fileID: 1057393923}
   - component: {fileID: 1057393922}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: CylinderObstacle (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21028,7 +21899,7 @@ GameObject:
   - component: {fileID: 1061565258}
   - component: {fileID: 1061565257}
   - component: {fileID: 1061565256}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21140,7 +22011,7 @@ GameObject:
   - component: {fileID: 1067336629}
   - component: {fileID: 1067336628}
   - component: {fileID: 1067336627}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (13)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21364,7 +22235,7 @@ GameObject:
   - component: {fileID: 1075376685}
   - component: {fileID: 1075376684}
   - component: {fileID: 1075376683}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21476,7 +22347,7 @@ GameObject:
   - component: {fileID: 1078383017}
   - component: {fileID: 1078383016}
   - component: {fileID: 1078383015}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21650,7 +22521,7 @@ GameObject:
   - component: {fileID: 1082339103}
   - component: {fileID: 1082339102}
   - component: {fileID: 1082339101}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21750,6 +22621,118 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1082339099}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1082386122
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1082386123}
+  - component: {fileID: 1082386126}
+  - component: {fileID: 1082386125}
+  - component: {fileID: 1082386124}
+  m_Layer: 10
+  m_Name: BoxObstacle (33)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1082386123
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1082386122}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.020660097, z: -0, w: 0.99978656}
+  m_LocalPosition: {x: -57.86, y: 34, z: -49.01}
+  m_LocalScale: {x: 2.3879366, y: 2.387937, z: 2.3879366}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1362124192}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.368, z: 0}
+--- !u!65 &1082386124
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1082386122}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1082386125
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1082386122}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7c552365a5bcfca45b05442404a692a0, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1082386126
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1082386122}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1083076834
 GameObject:
   m_ObjectHideFlags: 0
@@ -21762,7 +22745,7 @@ GameObject:
   - component: {fileID: 1083076838}
   - component: {fileID: 1083076837}
   - component: {fileID: 1083076836}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21928,7 +22911,7 @@ GameObject:
   - component: {fileID: 1086523097}
   - component: {fileID: 1086523096}
   - component: {fileID: 1086523095}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22040,7 +23023,7 @@ GameObject:
   - component: {fileID: 1089611310}
   - component: {fileID: 1089611309}
   - component: {fileID: 1089611308}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22209,7 +23192,7 @@ GameObject:
   - component: {fileID: 1090026665}
   - component: {fileID: 1090026664}
   - component: {fileID: 1090026663}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22352,7 +23335,7 @@ GameObject:
   - component: {fileID: 1095742467}
   - component: {fileID: 1095742466}
   - component: {fileID: 1095742465}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22491,7 +23474,7 @@ GameObject:
   - component: {fileID: 1103211679}
   - component: {fileID: 1103211678}
   - component: {fileID: 1103211677}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22603,7 +23586,7 @@ GameObject:
   - component: {fileID: 1103665258}
   - component: {fileID: 1103665257}
   - component: {fileID: 1103665256}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (15)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22831,7 +23814,7 @@ Transform:
   m_GameObject: {fileID: 1120430987}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.5, y: 2.29253, z: 0.20431}
+  m_LocalPosition: {x: -6.6, y: 16.44, z: 148.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -23093,7 +24076,7 @@ GameObject:
   - component: {fileID: 1126369861}
   - component: {fileID: 1126369860}
   - component: {fileID: 1126369859}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23550,7 +24533,7 @@ GameObject:
   - component: {fileID: 1146393712}
   - component: {fileID: 1146393711}
   - component: {fileID: 1146393710}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -23662,7 +24645,7 @@ GameObject:
   - component: {fileID: 1148195010}
   - component: {fileID: 1148195009}
   - component: {fileID: 1148195008}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24024,7 +25007,7 @@ GameObject:
   - component: {fileID: 1158136512}
   - component: {fileID: 1158136511}
   - component: {fileID: 1158136510}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24133,7 +25116,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1159769348}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24438,6 +25421,118 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.3753682, y: 1, z: 0.03629731}
   m_Center: {x: -0.1042584, y: 0, z: 0.024312817}
+--- !u!1 &1233690507
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1233690508}
+  - component: {fileID: 1233690511}
+  - component: {fileID: 1233690510}
+  - component: {fileID: 1233690509}
+  m_Layer: 10
+  m_Name: BoxObstacle (34)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1233690508
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1233690507}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.020660097, z: -0, w: 0.99978656}
+  m_LocalPosition: {x: -57.53, y: 36.42, z: -49.39}
+  m_LocalScale: {x: 2.3879366, y: 2.387937, z: 2.3879366}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1362124192}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.368, z: 0}
+--- !u!65 &1233690509
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1233690507}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1233690510
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1233690507}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 7c552365a5bcfca45b05442404a692a0, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1233690511
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1233690507}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1001 &1236400533
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -24582,7 +25677,7 @@ GameObject:
   - component: {fileID: 1254529822}
   - component: {fileID: 1254529821}
   - component: {fileID: 1254529820}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -24922,7 +26017,7 @@ GameObject:
   - component: {fileID: 1262316891}
   - component: {fileID: 1262316890}
   - component: {fileID: 1262316889}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25034,7 +26129,7 @@ GameObject:
   - component: {fileID: 1262737883}
   - component: {fileID: 1262737882}
   - component: {fileID: 1262737881}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25146,7 +26241,7 @@ GameObject:
   - component: {fileID: 1264305856}
   - component: {fileID: 1264305855}
   - component: {fileID: 1264305854}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25482,7 +26577,7 @@ GameObject:
   - component: {fileID: 1284638323}
   - component: {fileID: 1284638322}
   - component: {fileID: 1284638321}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25857,7 +26952,7 @@ GameObject:
   - component: {fileID: 1310235023}
   - component: {fileID: 1310235022}
   - component: {fileID: 1310235021}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (12)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26243,7 +27338,7 @@ GameObject:
   - component: {fileID: 1358965163}
   - component: {fileID: 1358965162}
   - component: {fileID: 1358965161}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26379,7 +27474,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1362124192}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Reactor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -26454,8 +27549,16 @@ Transform:
   - {fileID: 1756583124}
   - {fileID: 1022161650}
   - {fileID: 860426249}
+  - {fileID: 195535306}
+  - {fileID: 106828367}
   - {fileID: 280511601}
+  - {fileID: 657970540}
+  - {fileID: 383944135}
   - {fileID: 203096598}
+  - {fileID: 1233690508}
+  - {fileID: 387374041}
+  - {fileID: 18222664}
+  - {fileID: 1082386123}
   - {fileID: 1784463071}
   - {fileID: 758238332}
   - {fileID: 1618974735}
@@ -26465,6 +27568,7 @@ Transform:
   - {fileID: 1310235020}
   - {fileID: 1666059789}
   - {fileID: 966884769}
+  - {fileID: 1466994641}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1365943102
@@ -26533,7 +27637,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1371008230}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27320,7 +28424,7 @@ GameObject:
   - component: {fileID: 1401902144}
   - component: {fileID: 1401902143}
   - component: {fileID: 1401902142}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -27973,6 +29077,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: KeyPad (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 2693135022338981185, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2745406199654676684, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
       propertyPath: m_TagString
       value: interactable
@@ -28232,6 +29340,133 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1463772575}
   m_Mesh: {fileID: 4300004, guid: 6ebcc3cf4b50b1b42b8d0bcc0e4a198f, type: 3}
+--- !u!1 &1466994640
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1466994641}
+  - component: {fileID: 1466994643}
+  - component: {fileID: 1466994642}
+  m_Layer: 10
+  m_Name: Spot Light (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1466994641
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1466994640}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.17619607, y: 0.37737185, z: -0.79921824, w: 0.43335405}
+  m_LocalPosition: {x: -64.09, y: 46.38, z: -62.309998}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1362124192}
+  m_LocalEulerAnglesHint: {x: 26.775, y: 42.986, z: -112.357}
+--- !u!114 &1466994642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1466994640}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1466994643
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1466994640}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 0
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 600
+  m_Range: 23.79166
+  m_SpotAngle: 77.77533
+  m_InnerSpotAngle: 32.73973
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1 &1472717093
 GameObject:
   m_ObjectHideFlags: 0
@@ -28356,7 +29591,7 @@ GameObject:
   - component: {fileID: 1481651818}
   - component: {fileID: 1481651817}
   - component: {fileID: 1481651816}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28608,7 +29843,7 @@ GameObject:
   - component: {fileID: 1490095481}
   - component: {fileID: 1490095480}
   - component: {fileID: 1490095479}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: CylinderObstacle (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28722,7 +29957,7 @@ GameObject:
   - component: {fileID: 1494884058}
   - component: {fileID: 1494884057}
   - component: {fileID: 1494884056}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28834,7 +30069,7 @@ GameObject:
   - component: {fileID: 1500819644}
   - component: {fileID: 1500819643}
   - component: {fileID: 1500819642}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29016,7 +30251,7 @@ GameObject:
   - component: {fileID: 1503290854}
   - component: {fileID: 1503290853}
   - component: {fileID: 1503290852}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29128,7 +30363,7 @@ GameObject:
   - component: {fileID: 1504869897}
   - component: {fileID: 1504869896}
   - component: {fileID: 1504869895}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30124,7 +31359,7 @@ GameObject:
   - component: {fileID: 1547221876}
   - component: {fileID: 1547221875}
   - component: {fileID: 1547221874}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -30942,7 +32177,7 @@ GameObject:
   - component: {fileID: 1618974738}
   - component: {fileID: 1618974737}
   - component: {fileID: 1618974736}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (17)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31051,7 +32286,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1622926267}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31320,7 +32555,7 @@ GameObject:
   - component: {fileID: 1640139663}
   - component: {fileID: 1640139662}
   - component: {fileID: 1640139661}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31540,7 +32775,7 @@ GameObject:
   - component: {fileID: 1649864468}
   - component: {fileID: 1649864467}
   - component: {fileID: 1649864466}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31965,7 +33200,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1666059789}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: ReactorShelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32422,7 +33657,7 @@ GameObject:
   - component: {fileID: 1694149186}
   - component: {fileID: 1694149185}
   - component: {fileID: 1694149184}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32561,7 +33796,7 @@ GameObject:
   - component: {fileID: 1700164102}
   - component: {fileID: 1700164101}
   - component: {fileID: 1700164100}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32742,7 +33977,7 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
+  m_RenderPostProcessing: 1
   m_Antialiasing: 0
   m_AntialiasingQuality: 2
   m_StopNaN: 0
@@ -32931,7 +34166,7 @@ GameObject:
   - component: {fileID: 1710250146}
   - component: {fileID: 1710250145}
   - component: {fileID: 1710250144}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33245,7 +34480,7 @@ GameObject:
   - component: {fileID: 1724132834}
   - component: {fileID: 1724132833}
   - component: {fileID: 1724132832}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33566,7 +34801,7 @@ GameObject:
   - component: {fileID: 1748639662}
   - component: {fileID: 1748639661}
   - component: {fileID: 1748639660}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33859,7 +35094,7 @@ GameObject:
   - component: {fileID: 1756583127}
   - component: {fileID: 1756583126}
   - component: {fileID: 1756583125}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (21)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -33971,7 +35206,7 @@ GameObject:
   - component: {fileID: 1762536053}
   - component: {fileID: 1762536052}
   - component: {fileID: 1762536051}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: CylinderObstacle (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34147,7 +35382,7 @@ GameObject:
   - component: {fileID: 1780580356}
   - component: {fileID: 1780580355}
   - component: {fileID: 1780580354}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (16)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34325,7 +35560,7 @@ GameObject:
   - component: {fileID: 1784463074}
   - component: {fileID: 1784463073}
   - component: {fileID: 1784463072}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: BoxObstacle (23)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34576,7 +35811,7 @@ GameObject:
   - component: {fileID: 1808113752}
   - component: {fileID: 1808113751}
   - component: {fileID: 1808113750}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34758,7 +35993,7 @@ GameObject:
   - component: {fileID: 1813804171}
   - component: {fileID: 1813804170}
   - component: {fileID: 1813804169}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34870,7 +36105,7 @@ GameObject:
   - component: {fileID: 1816675233}
   - component: {fileID: 1816675232}
   - component: {fileID: 1816675231}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35022,7 +36257,7 @@ GameObject:
   - component: {fileID: 1821825992}
   - component: {fileID: 1821825991}
   - component: {fileID: 1821825990}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35134,7 +36369,7 @@ GameObject:
   - component: {fileID: 1828225125}
   - component: {fileID: 1828225124}
   - component: {fileID: 1828225123}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35546,7 +36781,7 @@ GameObject:
   - component: {fileID: 1851244114}
   - component: {fileID: 1851244113}
   - component: {fileID: 1851244112}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36277,7 +37512,7 @@ GameObject:
   - component: {fileID: 1890471278}
   - component: {fileID: 1890471277}
   - component: {fileID: 1890471276}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36451,7 +37686,7 @@ GameObject:
   - component: {fileID: 1894986018}
   - component: {fileID: 1894986017}
   - component: {fileID: 1894986016}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36650,7 +37885,7 @@ GameObject:
   - component: {fileID: 1908035788}
   - component: {fileID: 1908035787}
   - component: {fileID: 1908035786}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: CylinderObstacle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -36826,7 +38061,7 @@ GameObject:
   - component: {fileID: 1914670741}
   - component: {fileID: 1914670740}
   - component: {fileID: 1914670739}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37601,7 +38836,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1976462723}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Shelf (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37898,7 +39133,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -37925,6 +39160,27 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.7916247, y: 1.4376771, z: 0.05455307}
   m_Center: {x: 0.54, y: -0.008339745, z: -0.021879653}
+--- !u!65 &1998485721
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1998485712}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.7916247, y: 0.82, z: 0.05455307}
+  m_Center: {x: -0.2, y: 0.36, z: -0.021879653}
 --- !u!1001 &1999042231
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -38267,7 +39523,7 @@ GameObject:
   - component: {fileID: 2051065076}
   - component: {fileID: 2051065075}
   - component: {fileID: 2051065074}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: CylinderObstacle (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38386,7 +39642,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2064799256
 RectTransform:
   m_ObjectHideFlags: 0
@@ -38619,7 +39875,7 @@ GameObject:
   - component: {fileID: 2088354401}
   - component: {fileID: 2088354400}
   - component: {fileID: 2088354399}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38731,7 +39987,7 @@ GameObject:
   - component: {fileID: 2091536925}
   - component: {fileID: 2091536924}
   - component: {fileID: 2091536923}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39610,7 +40866,7 @@ GameObject:
   - component: {fileID: 2135869724}
   - component: {fileID: 2135869723}
   - component: {fileID: 2135869722}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Pillar (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -39948,7 +41204,7 @@ GameObject:
   - component: {fileID: 2143277290}
   - component: {fileID: 2143277289}
   - component: {fileID: 2143277288}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -40084,6 +41340,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: KeyPad
       objectReference: {fileID: 0}
+    - target: {fileID: 2693135022338981185, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2745406199654676684, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
       propertyPath: m_TagString
       value: interactable
@@ -40110,7 +41370,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4257529938930964292, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 314.126
+      value: 314.2
       objectReference: {fileID: 0}
     - target: {fileID: 4257529938930964292, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
       propertyPath: m_LocalRotation.w
@@ -40750,6 +42010,7 @@ PrefabInstance:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 749366657}
   - {fileID: 454780320}
   - {fileID: 1401051414}
   - {fileID: 657506309}

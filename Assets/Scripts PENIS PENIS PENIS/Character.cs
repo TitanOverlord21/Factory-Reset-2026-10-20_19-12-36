@@ -1,7 +1,5 @@
 using System;
 using System.Collections;
-using Unity.VisualScripting;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class Character : MonoBehaviour
@@ -241,11 +239,7 @@ public class Character : MonoBehaviour
 
         // debug shrink
 
-        if( Input.GetKeyDown(KeyCode.G))
-        {
-
-            ShrinkPlayer();
-        }
+        
 
     }
     

@@ -13,6 +13,10 @@ public class VictoryManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
+
         int attemptscounter = Timer.loopCount;
         LoopsText.text = attemptscounter.ToString();
         TimeText.text = Time.time.ToString("F0");
@@ -29,13 +33,9 @@ public class VictoryManager : MonoBehaviour
 
     public void EndTheGame()
     {
-        if( UnityEditor.EditorApplication.isPlaying )
-        {
-            UnityEditor.EditorApplication.isPlaying = false;
-        }
-        else {
+        
             Application.Quit();
-        }
+        
 
 
     }
