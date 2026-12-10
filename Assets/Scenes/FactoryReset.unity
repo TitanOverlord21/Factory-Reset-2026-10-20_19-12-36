@@ -39213,6 +39213,18 @@ PrefabInstance:
       propertyPath: m_TagString
       value: interactable
       objectReference: {fileID: 0}
+    - target: {fileID: 5006721750273158225, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
+      propertyPath: neutralSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 23db94b0e0da6c344b8639ba2b763ea9, type: 3}
+    - target: {fileID: 5006721750273158225, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
+      propertyPath: negativeSound
+      value: 
+      objectReference: {fileID: 8300000, guid: eabe55d0a1ba5df4bab533268ec50a47, type: 3}
+    - target: {fileID: 5006721750273158225, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
+      propertyPath: positiveSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 8b4ab62c2db89054c884cb6a17b10ef0, type: 3}
     - target: {fileID: 6042231855771121137, guid: 0d12b3350aaacd943b813a05e83587f9, type: 3}
       propertyPath: m_TagString
       value: interactable
