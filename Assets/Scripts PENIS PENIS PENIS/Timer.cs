@@ -9,7 +9,8 @@ public class Timer : MonoBehaviour
 
     public float Countdown = 10f;
     public float CountdownMax = 300f;
-    public float loopCount;
+    public static int loopCount;
+    public bool pickedUpGloves = false;
     
     [SerializeField] public GameObject Player;
     public GameObject spawnPoint;
@@ -56,6 +57,8 @@ public class Timer : MonoBehaviour
         rb = Player.GetComponent<Rigidbody>();
 
         Loop();
+
+        Player.transform.position = StartPosition1;
     }
 
     void Update()
@@ -109,8 +112,11 @@ public class Timer : MonoBehaviour
         Pod.SetActive(false);
         Shrink.SetActive(true);
 
+        if(pickedUpGloves)
+        {
+            Gloves.SetActive(true);
 
-        Gloves.SetActive(true);
+        }
 
 
         timerPLACEHOLDER.enabled = true;
@@ -205,6 +211,10 @@ public class Timer : MonoBehaviour
     private void MakeTimerLonger()
     {
         CountdownMax = 30;
+        pickedUpGloves = true;
+        Gloves.SetActive(true);
+    // Ben
+    // this is where the player recieves their gloves, put the sound trigger for equipping something right on this line here. 
     }
 
 

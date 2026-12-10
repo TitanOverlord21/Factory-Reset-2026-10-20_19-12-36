@@ -8,6 +8,9 @@ public class Eyes : MonoBehaviour
 {
     public RawImage reticle;
     public RawImage reticle2;
+
+    public bool inting = false;
+
     RaycastHit hit;
 
 
@@ -47,6 +50,7 @@ public class Eyes : MonoBehaviour
 
     private void Update()
     {
+        inting = false;
         float mouseX = Input.GetAxisRaw("Mouse X") * Time.deltaTime * sensX;
         float mouseY = Input.GetAxisRaw("Mouse Y") * Time.deltaTime * sensY;
 
@@ -75,12 +79,25 @@ public class Eyes : MonoBehaviour
 
 
         if(Physics.Raycast(DaCamera.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0f)), out hit, 10f)) {
-
-
+            if(hit.collider.CompareTag("interactable"))
+            {
+                inting = true;
+            }
 
 
         }
 
+        if(inting)
+        {
+            reticle.enabled = false;
+            reticle2.enabled = true;
+
+        }
+        else
+        {
+            reticle.enabled = true;
+            reticle2.enabled = false;
+        }
 
 
     }
