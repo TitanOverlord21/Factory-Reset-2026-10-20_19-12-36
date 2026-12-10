@@ -1,7 +1,6 @@
 using UnityEngine;
 using System;
 using System.Collections.Generic;
-using System.Threading;
 
 public class KeyPadScript : MonoBehaviour
 {
@@ -10,8 +9,7 @@ public class KeyPadScript : MonoBehaviour
     private List <int> CodeEntered = new List<int>();
 
     public static event Action CorrectCodeEntered;
-    public AudioClip neutralSound;
-    public AudioClip negativeSound;
+
 
 
     private void OnEnable()
@@ -27,49 +25,42 @@ public class KeyPadScript : MonoBehaviour
 
     //Just so it's easy to read, I'm going to bruteforce this in a way that doesn't scale at all to more keys
     private void ButtonIsClicked(string TargetStruck){
+        // Ben
+        // This line right here is the one for the sound effect.
+        // Or, if you have a sound effect for each individual key, put each of those sound effects inside each of these if/else if statements, right above the CodeEntered part.
+        // I believe in you.
         if (TargetStruck == "Button01"){
             CodeEntered.Add(1);
-            GetComponent<AudioSource>().PlayOneShot(neutralSound, 0.7f);
         }
         else if (TargetStruck == "Button02"){
             CodeEntered.Add(2);
-            GetComponent<AudioSource>().PlayOneShot(neutralSound, 0.7f);
         }
         else if (TargetStruck == "Button03"){
             CodeEntered.Add(3);
-            GetComponent<AudioSource>().PlayOneShot(neutralSound, 0.7f);
         }
         else if (TargetStruck == "Button04"){
             CodeEntered.Add(4);
-            GetComponent<AudioSource>().PlayOneShot(neutralSound, 0.7f);
         }
         else if (TargetStruck == "Button05"){
             CodeEntered.Add(5);
-            GetComponent<AudioSource>().PlayOneShot(neutralSound, 0.7f);
         }
         else if (TargetStruck == "Button06"){
             CodeEntered.Add(6);
-            GetComponent<AudioSource>().PlayOneShot(neutralSound, 0.7f);
         }
         else if (TargetStruck == "Button07"){
             CodeEntered.Add(7);
-            GetComponent<AudioSource>().PlayOneShot(neutralSound, 0.7f);
         }
         else if (TargetStruck == "Button08"){
             CodeEntered.Add(8);
-            GetComponent<AudioSource>().PlayOneShot(neutralSound, 0.7f);
         }
         else if (TargetStruck == "Button09"){
             CodeEntered.Add(9);
-            GetComponent<AudioSource>().PlayOneShot(neutralSound, 0.7f);
         }
         else if (TargetStruck == "Button10"){
             CodeEntered.Clear();
-            GetComponent<AudioSource>().PlayOneShot(neutralSound, 0.7f);
         }
         else if (TargetStruck == "Button11"){
             CodeEntered.Add(0);
-            GetComponent<AudioSource>().PlayOneShot(neutralSound, 0.7f);
         }
         else if (TargetStruck == "Button12"){
             CheckCode();
@@ -87,14 +78,13 @@ public class KeyPadScript : MonoBehaviour
     if (CodeEntered[0] == CorrectCode[0]){
         if (CodeEntered[1] == CorrectCode[1]){
             if (CodeEntered[2] == CorrectCode[2]){
-                if (CodeEntered[3] == CorrectCode[3]){    
+                if (CodeEntered[3] == CorrectCode[3]){
         Destroy(gameObject);
         CorrectCodeEntered?.Invoke();
     }   
     }
     }
     }
-    GetComponent<AudioSource>().PlayOneShot(negativeSound, 0.7f);
         // if (CorrectCode = CodeEntered){
         //     Debug.Log("This is where it does something for the right code");
         // }

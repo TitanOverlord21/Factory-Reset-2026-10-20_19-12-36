@@ -6,8 +6,6 @@ public class StairCode1 : MonoBehaviour
 
     [SerializeField] private AudioSource StairPickUpSound;
     // [SerializeField] private AudioSource StairRepairpSound;
-    int StairNumber;
-
 
     private string NameOfStair;
     // private float RightXValue = 0.0f;
@@ -19,22 +17,8 @@ public class StairCode1 : MonoBehaviour
     {
         NameOfStair = gameObject.name;//I guess I could just use gameObject.name instead of NameOfStair every time...
         char StairNumberWord = NameOfStair[11];
-        char StairNumberWord2 = NameOfStair[12];
-        string StairNumberWord3 = StairNumberWord2.ToString();
-        if (StairNumberWord3 == "a")
-        {
-             StairNumber = int.Parse(StairNumberWord.ToString());
-
-        }
-        else
-        {
-             StairNumber = int.Parse(StairNumberWord2.ToString());
-            StairNumber += 10;
-
-
-        }
-
         // Debug.Log("strnmbris" + StairNumberWord);
+        int StairNumber = int.Parse(StairNumberWord.ToString());
         if (StairNumber != 1){
         StairNumber -= 1;
         // I just had an AI calculate the angle they should follow from my original, simpler code. It just fed me the right number to multiply by now for Rain's stairs instead of mine.
@@ -72,7 +56,7 @@ public class StairCode1 : MonoBehaviour
         if (TargetStruck == NameOfStair){
             //go in the right place
         transform.localPosition = new Vector3(RightXValue, RightYValue, RightZValue);
-        this.transform.eulerAngles = new Vector3(-30f,-20.71f,0);
+        this.transform.eulerAngles = new Vector3(0,-20.71f,0);
             // StairPickUpSound.Play(); SHOULD EXIST BUT JUST 4 NOW
 
             gameObject.layer = LayerMask.NameToLayer("whatIsGround");

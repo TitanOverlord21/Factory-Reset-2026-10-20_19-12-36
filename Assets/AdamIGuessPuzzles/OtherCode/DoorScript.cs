@@ -25,6 +25,6 @@ public class DoorScript : MonoBehaviour
     }
     
     private void OpenDaDoor(){
-        transform.position += Vector3.down * 10f;
+        transform.position += Vector3.up * 10f;
     }
 }
