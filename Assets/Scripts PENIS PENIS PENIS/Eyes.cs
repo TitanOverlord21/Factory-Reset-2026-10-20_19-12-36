@@ -6,17 +6,13 @@ using UnityEngine.UI;
 
 public class Eyes : MonoBehaviour
 {
-
-
-
-
     public RawImage reticle;
     public RawImage reticle2;
+    RaycastHit hit;
+
+
 
     // use reticle.enabled = false & reticle2.enabled = true when things are interactable.
-    public RaycastHit hit;
-    RaycastHit WhatItHit;
-
 
 
     public float sensX;
@@ -41,11 +37,7 @@ public class Eyes : MonoBehaviour
 
     private void Start()
     {
-
-        Ray InteractBeam = DaCamera.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0f));
-
-
-        Cursor.lockState = CursorLockMode.Locked;
+       Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
 
         //Recognising camera
@@ -82,13 +74,10 @@ public class Eyes : MonoBehaviour
 
 
 
-        if(Physics.Raycast(transform.position, transform.forward, out hit, 10f))
-        {
-            if(hit.collider.CompareTag("interactable"))
-            {
-                Debug.Log("Interactable");
-            }
-        }
+        if(Physics.Raycast(DaCamera.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0f)), out hit, 10f)) {
+
+
+
 
         }
 
@@ -105,8 +94,10 @@ public class Eyes : MonoBehaviour
     //Adam trying to figure out Raycast for interact
     private void ShootInteractBeam(){
         //where to shoot (center of camera)
+    Ray InteractBeam = DaCamera.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0f));
 
     //It hits what it hits
+    RaycastHit WhatItHit;
 
     if (Physics.Raycast(InteractBeam, out WhatItHit, 10f)){
         string TargetStruck = WhatItHit.collider.gameObject.name;
