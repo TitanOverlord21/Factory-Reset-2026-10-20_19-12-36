@@ -1,10 +1,23 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using System;
+using UnityEngine.UI;
 
 public class Eyes : MonoBehaviour
 {
+    public RawImage reticle;
+    public RawImage reticle2;
+
+    public bool inting = false;
+
+    RaycastHit hit;
+
+
+
+    // use reticle.enabled = false & reticle2.enabled = true when things are interactable.
+
+
     public float sensX;
     public float sensY;
 
@@ -37,6 +50,7 @@ public class Eyes : MonoBehaviour
 
     private void Update()
     {
+        inting = false;
         float mouseX = Input.GetAxisRaw("Mouse X") * Time.deltaTime * sensX;
         float mouseY = Input.GetAxisRaw("Mouse Y") * Time.deltaTime * sensY;
 
@@ -61,7 +75,30 @@ public class Eyes : MonoBehaviour
         {
             hand.transform.localScale = new Vector3(1, 1, 1);
         }
-        
+
+
+
+        if(Physics.Raycast(DaCamera.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0f)), out hit, 10f)) {
+            if(hit.collider.CompareTag("interactable"))
+            {
+                inting = true;
+            }
+
+
+        }
+
+        if(inting)
+        {
+            reticle.enabled = false;
+            reticle2.enabled = true;
+
+        }
+        else
+        {
+            reticle.enabled = true;
+            reticle2.enabled = false;
+        }
+
 
     }
 
@@ -71,7 +108,7 @@ public class Eyes : MonoBehaviour
 
 
 
-//Adam trying to figure out Raycast for interact
+    //Adam trying to figure out Raycast for interact
     private void ShootInteractBeam(){
         //where to shoot (center of camera)
     Ray InteractBeam = DaCamera.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0f));

@@ -9,7 +9,8 @@ public class Timer : MonoBehaviour
 
     public float Countdown = 10f;
     public float CountdownMax = 300f;
-    public float loopCount;
+    public static int loopCount;
+    public bool pickedUpGloves = false;
     
     [SerializeField] public GameObject Player;
     public GameObject spawnPoint;
@@ -22,6 +23,7 @@ public class Timer : MonoBehaviour
 
     [SerializeField] public GameObject Pod;
     [SerializeField] public GameObject Gloves;
+    [SerializeField] public GameObject Shrink;
 
 
 
@@ -55,6 +57,8 @@ public class Timer : MonoBehaviour
         rb = Player.GetComponent<Rigidbody>();
 
         Loop();
+
+        Player.transform.position = StartPosition1;
     }
 
     void Update()
@@ -106,8 +110,13 @@ public class Timer : MonoBehaviour
         rb.constraints = ~RigidbodyConstraints.FreezePosition;
         Debug.Log("Loop Start");
         Pod.SetActive(false);
+        Shrink.SetActive(true);
 
-        Gloves.SetActive(true);
+        if(pickedUpGloves)
+        {
+            Gloves.SetActive(true);
+
+        }
 
 
         timerPLACEHOLDER.enabled = true;
@@ -124,10 +133,11 @@ public class Timer : MonoBehaviour
         loopCount++;
         num_attempts.text = loopCount.ToString("F0");
 
-        
+        Shrink.SetActive(false);
 
 
-        
+
+
         Player.transform.position = StartPosition3;
 
         Frozen = true;
@@ -188,15 +198,31 @@ public class Timer : MonoBehaviour
     {
         // StairsForNow.StairFixed1 += FixSelf1;
         GlovesScript.GlovesOn += MakeTimerLonger;
+        ShrinkPowerUp.shrinkTime += shrinkTimer;
+
     }
     private void OnDisable()
     {
         // StairsForNow.StairFixed1 -= FixSelf1;
         GlovesScript.GlovesOn -= MakeTimerLonger;
+        ShrinkPowerUp.shrinkTime -= shrinkTimer;
     }
 
     private void MakeTimerLonger()
     {
         CountdownMax = 30;
+        pickedUpGloves = true;
+        Gloves.SetActive(true);
+    // Ben
+    // this is where the player recieves their gloves, put the sound trigger for equipping something right on this line here. 
     }
+
+
+    private void shrinkTimer()
+    {
+        CountdownMax = 60;
+        Shrink.SetActive(false);
+
+    }
+
 }

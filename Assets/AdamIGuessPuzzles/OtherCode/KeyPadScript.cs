@@ -25,6 +25,10 @@ public class KeyPadScript : MonoBehaviour
 
     //Just so it's easy to read, I'm going to bruteforce this in a way that doesn't scale at all to more keys
     private void ButtonIsClicked(string TargetStruck){
+        // Ben
+        // This line right here is the one for the sound effect.
+        // Or, if you have a sound effect for each individual key, put each of those sound effects inside each of these if/else if statements, right above the CodeEntered part.
+        // I believe in you.
         if (TargetStruck == "Button01"){
             CodeEntered.Add(1);
         }

@@ -25,7 +25,6 @@ public class DoorScript : MonoBehaviour
     }
     
     private void OpenDaDoor(){
-        // this.transform.eulerAngles = new Vector3(0,90,0);
-        transform.localPosition = new Vector3(16.8999996f,0.899999976f,74f);
+        transform.position += Vector3.up * 10f;
     }
 }
